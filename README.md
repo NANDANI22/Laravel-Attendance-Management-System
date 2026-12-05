@@ -22,7 +22,7 @@ A web-based, role-based Attendance Management System developed using Laravel and
 
 ## Technologies Used
 
-- **Backend:** PHP, Laravel
+- **Backend:** PHP,Laravel
 - **Database:** MySQL
 - **Frontend:** HTML, CSS, JavaScript, Bootstrap
 - **Tools:** VS Code, XAMPP / Local Development Environment, Git, GitHub
